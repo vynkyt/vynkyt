@@ -11,7 +11,6 @@ i also love building cool stuff at the intersection of physics & medicine! learn
 ---
 
 ### recent projects
-
 - **[fairygotchi](https://github.com/vynkyt/fairygotchi)**: virtual fairy that takes care of ME rather than me of it (gives reminders at intervals and acts silly)
 - **[snow angel](https://github.com/vynkyt/snow-angel)**: snowglobe trinket with cute angel inside and a false bottom (3D modelling, cad)
 - **[data labeller](https://datalabeller.vkyt.hackclub.app/)**: media annotation pipeline for images, videos, and audio datasets, with automated quality control using AI
@@ -19,6 +18,7 @@ i also love building cool stuff at the intersection of physics & medicine! learn
 - **[study nook](https://cosy-study-dashboard.vercel.app/)**: study + life tracking dashboard with increasingly niche features
 
 ### mini projects 
+- **[lulu slackbot](https://github.com/vynkyt/lulu-slack)**: a slackbot named after Hack Club Fallen's lulu and made for Advent's day 4 mission
 - **[mini sql](http://mini-sql.vercel.app/)**: mini SQL engine that parses through local `.db` files
 - **[md-anki](https://md-anki.vercel.app/)**: converts `.md` to `.apkg` for anki flashcards
 
